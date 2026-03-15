@@ -1,0 +1,4 @@
+opensubtitlescom
+guessit
+srt
+python-dotenv
