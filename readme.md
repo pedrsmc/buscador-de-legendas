@@ -1,39 +1,75 @@
 # Buscador de Legendas
 
-Programa em Python que **busca e baixa automaticamente legendas em português (pt-BR)** para filmes/séries selecionadas.
+Programa em Python para **buscar e baixar automaticamente legendas em português (pt-BR)** para filmes/séries selecionados.
 
-A legenda `.srt` é salva na **mesma pasta do vídeo**.
+---
 
-## Como usar
+## Instalação
 
-1. Instale as dependências:
+Clone o repositório:
+
+```
+git clone <repo>
+cd busca-legendas
+```
+
+Instale as dependências:
 
 ```
 pip install -r requirements.txt
 ```
 
-2. Configure o `.env`:
+---
+
+## Configuração da API 
+
+Edite o arquivo `.env`
 
 ```
-API_KEY=sua_api_key
-USUARIO=seu_usuario
-SENHA=sua_senha
+API_KEY=
+USUARIO=
+SENHA=
 ```
 
-3. Execute:
+Este código consome a API da OpenSubtitles, logo é preciso ter uma API KEY, USUARIO e SENHA criados em: https://www.opensubtitles.com
+
+---
+
+## Gerar executável (.exe)
+
+Instale o PyInstaller:
 
 ```
-python main.py
+pip install pyinstaller
 ```
 
-Selecione um ou mais vídeos e o programa baixará as legendas automaticamente.
-
-## Gerar executável
+Gerar o executável:
 
 ```
 pyinstaller --onefile --noconsole main.py --collect-all guessit --collect-all babelfish --collect-all rebulk
 ```
 
-O executável ficará em `dist/`.
+O arquivo será criado em:
 
-Para funcionar, coloque o `.env` **na mesma pasta do `.exe`**.
+```
+dist/main.exe
+```
+
+Para rodar o programa, coloque o `.env` **na mesma pasta do executável**.
+
+```
+main.exe
+.env
+```
+
+---
+
+## Observações
+
+* O programa depende da API do OpenSubtitles para funcionar.
+* Nem todos os vídeos possuem legendas disponíveis.
+* O nome do arquivo do vídeo influencia na precisão da busca.
+
+---
+
+Projeto para fins educacionais.
