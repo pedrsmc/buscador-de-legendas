@@ -10,7 +10,7 @@ Clone o repositório:
 
 ```
 git clone <repo>
-cd busca-legendas
+cd buscador-de-legendas
 ```
 
 Instale as dependências:
